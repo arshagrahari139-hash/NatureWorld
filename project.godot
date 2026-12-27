@@ -1,0 +1,16 @@
+config_version=5
+[application]
+config/name="Nature World"
+run/main_scene="res://World.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=0
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+scaling_3d/scale=0.8
+lights_and_shadows/directional_shadow/size=1024
+[physics]
+common/physics_ticks_per_second=60
